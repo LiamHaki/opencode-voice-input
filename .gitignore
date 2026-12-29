@@ -1,0 +1,8 @@
+.venv/
+.vscode/
+config.json
+.env
+daemon.log
+__pycache__/
+*.pyc
+.pytest_cache/

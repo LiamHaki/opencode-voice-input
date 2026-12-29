@@ -1,0 +1,8 @@
+id = "voice-input"
+name = "Voice Input (Groq Whisper)"
+version = "0.1.0"
+contract = "1.23"
+description = "Nhập liệu giọng nói trực tiếp trong OpenCode: chữ nhảy ra khi đang nói và AI tự chỉnh câu chữ."
+entry = "init.js"
+os = ["windows"]
+capabilities = ["process", "network", "secrets"]
